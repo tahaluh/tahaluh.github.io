@@ -1,4 +1,5 @@
 const translationsToEnglish = new Map([
+  ["2023 – atual", "2023 – present"],
   ["Infraestrutura em servidores Hetzner com balanceamento de carga para ingestão e consulta de eventos.", "Infrastructure on Hetzner servers with load balancing for event ingestion and querying."],
   ["Ingestão e analytics com ClickHouse e Supabase, processando cerca de 4 milhões de webhooks por dia.", "Ingestion and analytics with ClickHouse and Supabase, processing approximately 4 million webhooks per day."],
   ["ContentiZAP em Payload CMS, React e TypeScript para criação, gerenciamento e distribuição de aulas.", "ContentiZAP uses Payload CMS, React and TypeScript for lesson creation, management and distribution."],
